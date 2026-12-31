@@ -22,6 +22,8 @@
             echo "Input kosong";
         } elseif (strlen($input) < 4) {
             echo "Input harus lebih dari 3 karakter";
+        } else if (strlen($input) > 20) {
+            echo "Input terlalu panjang";
         } else {
             echo htmlspecialchars($input);
         }
